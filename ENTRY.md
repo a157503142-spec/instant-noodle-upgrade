@@ -1,0 +1,1 @@
+Drop a soft egg in for the last minute, kill the heat, and let its yolk melt into the sour-spicy broth until the whole bowl turns silky and restaurant-rich.
